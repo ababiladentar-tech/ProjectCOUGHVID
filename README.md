@@ -44,11 +44,11 @@ Dari setiap rekaman diambil 26 fitur domain waktu dan domain frekuensi (termasuk
 
 ## Menjalankan
 
-Dataset tidak disimpan di repo dan tidak perlu diunduh manual. Notebook mengunduh COUGHVID v3 otomatis dari [folder Google Drive kelompok](https://drive.google.com/drive/folders/1U5b9gqRHSTqcnlwhBJ1NFCI8E_QjPBaE?usp=drive_link) saat pertama dijalankan.
+Dataset tidak disimpan di repo. Di Google Colab, notebook membaca data langsung dari [folder Google Drive kelompok](https://drive.google.com/drive/folders/1U5b9gqRHSTqcnlwhBJ1NFCI8E_QjPBaE?usp=drive_link) lewat `drive.mount`, tanpa mengunduh.
 
-1. Buka `DSP_Final.ipynb` di Google Colab atau Jupyter lokal. Di komputer lokal, `ffmpeg` harus sudah terpasang.
-2. Jalankan semua sel. Sel data akan memasang `gdown`, mengunduh `public_dataset_v3.zip` (±2,3 GB), lalu mengekstraknya ke `data/coughvid/`.
-3. Kalau waktu eksekusi dibatasi, jalankan `python run_chunk.py DSP_Final.ipynb 120` berulang kali sampai muncul `SELESAI SEMUA`.
+1. Sekali saja: buka link folder, klik kanan folder **dataset psd**, lalu pilih *Organize* → *Add shortcut* → *My Drive*.
+2. Buka `DSP_Final.ipynb` di Colab, lalu jalankan semua sel dan izinkan akses Drive saat diminta.
+3. Untuk menjalankan di komputer lokal, taruh data di `data/coughvid/`. Kalau waktu eksekusi dibatasi, gunakan `python run_chunk.py DSP_Final.ipynb 120` berulang kali.
 
 ## Rujukan
 
