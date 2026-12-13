@@ -44,11 +44,11 @@ Dari setiap rekaman diambil 26 fitur domain waktu dan domain frekuensi (termasuk
 
 ## Menjalankan
 
-Dataset tidak disimpan di repo. Di Google Colab, notebook membaca data langsung dari [folder Google Drive kelompok](https://drive.google.com/drive/folders/1U5b9gqRHSTqcnlwhBJ1NFCI8E_QjPBaE?usp=drive_link) lewat `drive.mount`, tanpa mengunduh.
+Dataset tidak disimpan di repo. Notebook mengambilnya otomatis dari [folder Google Drive kelompok](https://drive.google.com/drive/folders/1U5b9gqRHSTqcnlwhBJ1NFCI8E_QjPBaE?usp=drive_link) lewat Drive API. Yang diambil hanya metadata dan sekitar 2.350 rekaman berlabel ahli.
 
-1. Sekali saja: buka link folder, klik kanan folder **dataset psd**, lalu pilih *Organize* → *Add shortcut* → *My Drive*.
-2. Buka `DSP_Final.ipynb` di Colab, lalu jalankan semua sel dan izinkan akses Drive saat diminta.
-3. Untuk menjalankan di komputer lokal, taruh data di `data/coughvid/`. Kalau waktu eksekusi dibatasi, gunakan `python run_chunk.py DSP_Final.ipynb 120` berulang kali.
+1. Buka `DSP_Final.ipynb` di Google Colab, lalu jalankan semua sel.
+2. Saat diminta, login dengan akun Google yang punya akses ke folder tersebut.
+3. Untuk menjalankan di komputer lokal, taruh data di `data/coughvid/coughvid_20211012/`. Kalau waktu eksekusi dibatasi, gunakan `python run_chunk.py DSP_Final.ipynb 120` berulang kali.
 
 ## Rujukan
 
