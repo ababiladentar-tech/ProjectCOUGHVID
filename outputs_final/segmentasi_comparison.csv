@@ -1,0 +1,3 @@
+segmentasi,akurasi,balanced_acc,f1_wet,sensitivitas,spesifisitas,auc
+Minggu 2 (digabung),0.641,0.641,0.455,0.641,0.641,0.683
+Final (per batuk),0.639,0.643,0.461,0.652,0.635,0.681

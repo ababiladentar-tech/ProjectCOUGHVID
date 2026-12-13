@@ -1,0 +1,7 @@
+# Dataset COUGHVID tidak di-commit (unduh sendiri, lihat README)
+data/
+dataset psd/
+*.zip
+outputs_final/cache/
+.ipynb_checkpoints/
+__pycache__/

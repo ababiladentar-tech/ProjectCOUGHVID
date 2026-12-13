@@ -1,0 +1,2 @@
+model,n_latih,n_uji,akurasi,f1_wet,sensitivitas,spesifisitas,auc,MAX_RECORDINGS
+Regresi logistik (baseline),319,80,0.562,0.598,0.65,0.475,0.561,400

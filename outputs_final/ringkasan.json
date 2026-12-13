@@ -1,0 +1,72 @@
+{
+ "rekaman_tersaring": 2188,
+ "dry": 1678,
+ "wet": 510,
+ "berhasil_ekstraksi": 2077,
+ "fitur_signifikan": [
+  "n_puncak_envelope",
+  "durasi",
+  "n_batuk",
+  "mfcc_1",
+  "mfcc_9",
+  "spectral_flatness",
+  "mfcc_3"
+ ],
+ "model_terbaik": "Regresi logistik",
+ "cv": {
+  "Regresi logistik": {
+   "akurasi": 0.639,
+   "balanced_acc": 0.643,
+   "f1_wet": 0.461,
+   "sensitivitas": 0.652,
+   "spesifisitas": 0.635,
+   "auc": 0.681
+  },
+  "SVM (RBF)": {
+   "akurasi": 0.652,
+   "balanced_acc": 0.616,
+   "f1_wet": 0.425,
+   "sensitivitas": 0.547,
+   "spesifisitas": 0.685,
+   "auc": 0.668
+  },
+  "Random forest": {
+   "akurasi": 0.762,
+   "balanced_acc": 0.545,
+   "f1_wet": 0.21,
+   "sensitivitas": 0.134,
+   "spesifisitas": 0.956,
+   "auc": 0.654
+  }
+ },
+ "uji_bersih": {
+  "akurasi": 0.625,
+  "balanced_acc": 0.622,
+  "f1_wet": 0.439,
+  "sensitivitas": 0.616,
+  "spesifisitas": 0.628,
+  "auc": 0.69
+ },
+ "snr": {
+  "bersih": {
+   "balanced_acc": 0.622,
+   "auc": 0.69
+  },
+  "20": {
+   "balanced_acc": 0.647,
+   "auc": 0.697
+  },
+  "10": {
+   "balanced_acc": 0.625,
+   "auc": 0.674
+  },
+  "5": {
+   "balanced_acc": 0.611,
+   "auc": 0.59
+  },
+  "0": {
+   "balanced_acc": 0.578,
+   "auc": 0.58
+  }
+ }
+}
