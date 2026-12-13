@@ -44,9 +44,11 @@ Dari setiap rekaman diambil 26 fitur domain waktu dan domain frekuensi (termasuk
 
 ## Menjalankan
 
-1. Unduh `public_dataset_v3.zip` (COUGHVID v3, [Zenodo](https://zenodo.org/records/7024894)), lalu ekstrak ke `data/coughvid/`. Notebook juga bisa mengunduhnya sendiri dari folder Google Drive kelompok.
-2. Pasang dependensi: `pip install numpy pandas scipy scikit-learn librosa soundfile joblib matplotlib`. `ffmpeg` juga harus terpasang.
-3. Jalankan `DSP_Final.ipynb`. Kalau waktu eksekusi dibatasi, gunakan `python run_chunk.py DSP_Final.ipynb 120` berulang kali sampai muncul `SELESAI SEMUA`.
+Dataset tidak disimpan di repo dan tidak perlu diunduh manual. Notebook mengunduh COUGHVID v3 otomatis dari [folder Google Drive kelompok](https://drive.google.com/drive/folders/1U5b9gqRHSTqcnlwhBJ1NFCI8E_QjPBaE?usp=drive_link) saat pertama dijalankan.
+
+1. Buka `DSP_Final.ipynb` di Google Colab atau Jupyter lokal. Di komputer lokal, `ffmpeg` harus sudah terpasang.
+2. Jalankan semua sel. Sel data akan memasang `gdown`, mengunduh `public_dataset_v3.zip` (±2,3 GB), lalu mengekstraknya ke `data/coughvid/`.
+3. Kalau waktu eksekusi dibatasi, jalankan `python run_chunk.py DSP_Final.ipynb 120` berulang kali sampai muncul `SELESAI SEMUA`.
 
 ## Rujukan
 
